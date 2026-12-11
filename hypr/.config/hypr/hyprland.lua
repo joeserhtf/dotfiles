@@ -11,7 +11,8 @@ local function apply_laptop_layout(docked)
 			output = "eDP-1",
 			mode = "1920x1080@144",
 			position = "1920x100",
-			scale = "1.25",
+			-- scale = "1.25",
+			scale = "1",
 			-- transform = 2,
 			-- keep windows out of the top strip covered by the wood piece
 			-- reserved = { top = 170 },
@@ -90,7 +91,7 @@ hl.on("hyprland.start", function()
 	hl.exec_cmd("xdg-settings set default-web-browser app.zen_browser.zen.desktop")
 
 	-- Whatsapp
-	hl.exec_cmd("zapfast", { workspace = "3 silent" })
+	hl.exec_cmd("zapfast", { workspace = "5 silent" })
 
 	-- Default applications for workspaces
 	-- hl.exec_cmd("ghostty --command=tmux", { workspace = "1 silent" })
